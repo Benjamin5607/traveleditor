@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 19:18",
+  "last_updated": "2026-12-03 22:57",
   "source": {
     "crawl": "Wikivoyage city extracts plus Wikipedia search and summary APIs",
     "enrichment": "Groq chat completions when GROQ_API_KEY is available",
@@ -997,19 +997,19 @@
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요."
           },
           {
-            "title": "Villa Ada",
+            "title": "Pantheon, Rome",
             "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
-            "why": "Villa Ada is a park in Rome, Italy, with a surface of 180 hectares It is the second largest in the city after Villa Doria Pamphili. It is located in the northeastern part of the ci",
+            "why": "The Pantheon is an ancient Polytheist temple in Rome, Italy, originally built under Roman emperor Augustus and reconstructed under Hadrian (117–138).",
             "source_titles": [
-              "Villa Ada"
+              "Pantheon, Rome"
             ],
             "source_urls": [
-              "https://en.wikipedia.org/wiki/Villa_Ada"
+              "https://en.wikipedia.org/wiki/Pantheon%2C_Rome"
             ],
-            "official_url": "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/ville_dei_nobili/villa_ada_savoia",
+            "official_url": "http://www.polomusealelazio.beniculturali.it/index.php?it/232/pantheon",
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
-            "lat": 41.932039,
-            "lng": 12.501497
+            "lat": 41.8986,
+            "lng": 12.4768
           }
         ],
         "Berlin": [
@@ -1595,20 +1595,20 @@
           "official_url": "https://www.viefrancigene.org"
         },
         {
-          "title": "Villa Ada",
-          "extract": "Villa Ada is a park in Rome, Italy, with a surface of 180 hectares It is the second largest in the city after Villa Doria Pamphili. It is located in the northeastern part of the city.",
-          "url": "https://en.wikipedia.org/wiki/Villa_Ada",
-          "official_url": "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/ville_dei_nobili/villa_ada_savoia",
-          "lat": 41.932039,
-          "lng": 12.501497
-        },
-        {
           "title": "Pantheon, Rome",
           "extract": "The Pantheon is an ancient Polytheist temple in Rome, Italy, originally built under Roman emperor Augustus and reconstructed under Hadrian (117–138).",
           "url": "https://en.wikipedia.org/wiki/Pantheon%2C_Rome",
           "official_url": "http://www.polomusealelazio.beniculturali.it/index.php?it/232/pantheon",
           "lat": 41.8986,
           "lng": 12.4768
+        },
+        {
+          "title": "Villa Ada",
+          "extract": "Villa Ada is a park in Rome, Italy, with a surface of 180 hectares It is the second largest in the city after Villa Doria Pamphili. It is located in the northeastern part of the city.",
+          "url": "https://en.wikipedia.org/wiki/Villa_Ada",
+          "official_url": "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/ville_dei_nobili/villa_ada_savoia",
+          "lat": 41.932039,
+          "lng": 12.501497
         }
       ],
       "Berlin": [
