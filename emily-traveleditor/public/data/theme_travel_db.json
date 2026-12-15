@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 11:38",
+  "last_updated": "2026-12-15 17:42",
   "source": {
     "crawl": "Wikivoyage city extracts plus Wikipedia search and summary APIs",
     "enrichment": "Groq chat completions when GROQ_API_KEY is available",
@@ -222,6 +222,34 @@
             "reservation_hint": "출처 링크에서 운영 정보를 먼저 확인하세요.",
             "lat": 25.107,
             "lng": 121.843
+          },
+          {
+            "title": "Datong District, Taipei",
+            "angle": "차, 커피, 고요한 산책처럼 마음이 진정되는 장소",
+            "why": "Datong District or Tatung is a district of Taipei City, Taiwan. It is located between the Taipei Metro Red Line and eastern shore of the Tamsui River, and between Civic Boulevard a",
+            "source_titles": [
+              "Datong District, Taipei"
+            ],
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Datong_District%2C_Taipei"
+            ],
+            "official_url": "https://dtdo.gov.taipei/",
+            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
+            "lat": 25.05972222,
+            "lng": 121.51416667
+          },
+          {
+            "title": "Wanda–Zhonghe–Shulin Line",
+            "angle": "차, 커피, 고요한 산책처럼 마음이 진정되는 장소",
+            "why": "The Wanda–Zhonghe–Shulin Line, also known as Light Green Line, is a metro line under construction in Taipei. It is managed by the Taipei City Government Department of Rapid Transit",
+            "source_titles": [
+              "Wanda–Zhonghe–Shulin Line"
+            ],
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line"
+            ],
+            "official_url": "",
+            "reservation_hint": "출처 링크에서 운영 정보를 먼저 확인하세요."
           }
         ],
         "Barcelona": [],
@@ -416,6 +444,28 @@
           "official_url": "",
           "lat": 25.107,
           "lng": 121.843
+        },
+        {
+          "title": "Datong District, Taipei",
+          "extract": "Datong District or Tatung is a district of Taipei City, Taiwan. It is located between the Taipei Metro Red Line and eastern shore of the Tamsui River, and between Civic Boulevard and the Sun Yat-sen Freeway. The southern part of this district is known as Twatutia, one of the first settlements in what is now Taipei and once the commercial center. Taipei's commercial center has since shifted southeast to Zhongzheng, Da'an and Xinyi, and Datong is far less important economically. Some of the last vestiges of Twatutia's commercial importance is preserved on Dihua Street. The old town of Daronpon is in the northern part of the district.",
+          "url": "https://en.wikipedia.org/wiki/Datong_District%2C_Taipei",
+          "official_url": "https://dtdo.gov.taipei/",
+          "lat": 25.05972222,
+          "lng": 121.51416667
+        },
+        {
+          "title": "Wanda–Zhonghe–Shulin Line",
+          "extract": "The Wanda–Zhonghe–Shulin Line, also known as Light Green Line, is a metro line under construction in Taipei. It is managed by the Taipei City Government Department of Rapid Transit Systems and scheduled to be complete in 2027. Following the Taipei Metro's color coding scheme, the Wanda-Zhonghe-Shulin Line will be light green, coding the line as LG. When Phase I is completed, the line is expected to carry 270,000 riders per day, and passengers will be able to travel between the terminus at Zhonghe Senior High School and Taipei Main Station in 25 minutes.",
+          "url": "https://en.wikipedia.org/wiki/Wanda%E2%80%93Zhonghe%E2%80%93Shulin_Line",
+          "official_url": ""
+        },
+        {
+          "title": "Fushan Botanical Garden",
+          "extract": "The Fushan Botanical Garden is a botanical garden in Yuanshan Township, Yilan County and Wulai District, New Taipei in Taiwan. It is managed by Taiwan Forestry Research Institute.",
+          "url": "https://en.wikipedia.org/wiki/Fushan_Botanical_Garden",
+          "official_url": "https://fushan.tfri.gov.tw/en/index.aspx",
+          "lat": 24.75969444,
+          "lng": 121.59030556
         }
       ],
       "Barcelona": [],
