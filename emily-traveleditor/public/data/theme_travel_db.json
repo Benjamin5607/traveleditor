@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 03:15",
+  "last_updated": "2026-12-20 02:58",
   "source": {
     "crawl": "Wikivoyage city extracts plus Wikipedia search and summary APIs",
     "enrichment": "Groq chat completions when GROQ_API_KEY is available",
@@ -733,21 +733,6 @@
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
             "lat": 51.49472222,
             "lng": -0.13527778
-          },
-          {
-            "title": "St Paul's Cathedral",
-            "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
-            "why": "St Paul's Cathedral, formally the Cathedral Church of St Paul in London, is an Anglican cathedral in London, England, the seat of the bishop of London. The cathedral serves as the ",
-            "source_titles": [
-              "St Paul's Cathedral"
-            ],
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/St_Paul's_Cathedral"
-            ],
-            "official_url": "http://www.stpauls.co.uk/",
-            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
-            "lat": 51.5138,
-            "lng": -0.0983
           }
         ],
         "Paris": [
@@ -1430,14 +1415,6 @@
           "official_url": "http://www.westminster.gov.uk/",
           "lat": 51.49472222,
           "lng": -0.13527778
-        },
-        {
-          "title": "St Paul's Cathedral",
-          "extract": "St Paul's Cathedral, formally the Cathedral Church of St Paul in London, is an Anglican cathedral in London, England, the seat of the bishop of London. The cathedral serves as the mother church of the Diocese of London in the Church of England. It is on Ludgate Hill at the highest point of the City of London. Its dedication in honour of Paul the Apostle dates back to the original cathedral church on this site, founded in AD 604. The high-domed present structure, which was completed in 1710, is a Grade I listed building that was designed in the English Baroque style by Sir Christopher Wren. The cathedral's reconstruction was part of a major rebuilding programme initiated in the aftermath of t",
-          "url": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
-          "official_url": "http://www.stpauls.co.uk/",
-          "lat": 51.5138,
-          "lng": -0.0983
         }
       ],
       "Paris": [
