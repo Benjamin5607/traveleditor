@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 03:35",
+  "last_updated": "2026-12-28 04:00",
   "source": {
     "crawl": "Wikivoyage city extracts plus Wikipedia search and summary APIs",
     "enrichment": "Groq chat completions when GROQ_API_KEY is available",
@@ -107,36 +107,6 @@
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
             "lat": 34.68722222,
             "lng": 135.52583333
-          },
-          {
-            "title": "Tennōji-ku",
-            "angle": "차, 커피, 고요한 산책처럼 마음이 진정되는 장소",
-            "why": "Tennōji Ward is one of 24 wards of Osaka, Osaka Prefecture, Japan. It is named after the Shitennō-ji, the temple of the Four Heavenly Kings, which is located in the ward.",
-            "source_titles": [
-              "Tennōji-ku"
-            ],
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Tenn%C5%8Dji-ku"
-            ],
-            "official_url": "https://www.city.osaka.lg.jp/tennoji/",
-            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
-            "lat": 34.65777778,
-            "lng": 135.51944444
-          },
-          {
-            "title": "Hakata Station",
-            "angle": "차, 커피, 고요한 산책처럼 마음이 진정되는 장소",
-            "why": "Hakata Station  is a major railway station in Hakata-ku, Fukuoka, Japan. It is the largest and busiest railway terminal in Kyushu, and is a gateway to other cities in Kyushu for tr",
-            "source_titles": [
-              "Hakata Station"
-            ],
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Hakata_Station"
-            ],
-            "official_url": "",
-            "reservation_hint": "출처 링크에서 운영 정보를 먼저 확인하세요.",
-            "lat": 33.589803,
-            "lng": 130.420681
           }
         ],
         "London": [],
@@ -446,23 +416,7 @@
             "lng": 126.98333333
           }
         ],
-        "Tokyo": [
-          {
-            "title": "Roppongi",
-            "angle": "클럽, 스픽이지 바, 특이한 콘셉트 바처럼 밤의 에너지가 강한 장소",
-            "why": "Roppongi is a district of Minato, Tokyo, Japan, famous for the Roppongi Hills development area, an upscale commercial and residential complex, and night club scene. Several foreign",
-            "source_titles": [
-              "Roppongi"
-            ],
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Roppongi"
-            ],
-            "official_url": "",
-            "reservation_hint": "출처 링크에서 운영 정보를 먼저 확인하세요.",
-            "lat": 35.66,
-            "lng": 139.73
-          }
-        ],
+        "Tokyo": [],
         "Osaka": [],
         "London": [
           {
@@ -907,6 +861,21 @@
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요."
           },
           {
+            "title": "Taipei Grand Mosque",
+            "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
+            "why": "The Taipei Grand Mosque, abbreviated as TGM, and also known as the Taipei Zheng He Mosque is a mosque located in the Da'an District of Taipei City, in Taiwan. It is the largest and",
+            "source_titles": [
+              "Taipei Grand Mosque"
+            ],
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque"
+            ],
+            "official_url": "http://www.taipeimosque.org.tw/",
+            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
+            "lat": 25.02805556,
+            "lng": 121.53416667
+          },
+          {
             "title": "Beitou District",
             "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
             "why": "Beitou District is the northernmost of the twelve districts of Taipei City, Taiwan. The historical spelling of the district is Peitou. The name originates from the Ketagalan word K",
@@ -969,19 +938,6 @@
         ],
         "Rome": [
           {
-            "title": "Via Francigena",
-            "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
-            "why": "The Via Francigena, also known as Francisca or Romea, is an ancient itinerary and pilgrimage route running from the cathedral city of Canterbury in England, through France and Swit",
-            "source_titles": [
-              "Via Francigena"
-            ],
-            "source_urls": [
-              "https://en.wikipedia.org/wiki/Via_Francigena"
-            ],
-            "official_url": "https://www.viefrancigene.org",
-            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요."
-          },
-          {
             "title": "Archbasilica of Saint John Lateran",
             "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
             "why": "The Archbasilica of Saint John Lateran, commonly known as the Lateran Basilica or Saint John Lateran, is the Catholic cathedral of the Diocese of Rome in the city of Rome, Italy. I",
@@ -995,6 +951,19 @@
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
             "lat": 41.88590556,
             "lng": 12.50615556
+          },
+          {
+            "title": "Via Francigena",
+            "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
+            "why": "The Via Francigena, also known as Francisca or Romea, is an ancient itinerary and pilgrimage route running from the cathedral city of Canterbury in England, through France and Swit",
+            "source_titles": [
+              "Via Francigena"
+            ],
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Via_Francigena"
+            ],
+            "official_url": "https://www.viefrancigene.org",
+            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요."
           },
           {
             "title": "Pantheon, Rome",
@@ -1079,22 +1048,6 @@
           "official_url": "http://www.osakacastle.net/english/",
           "lat": 34.68722222,
           "lng": 135.52583333
-        },
-        {
-          "title": "Tennōji-ku",
-          "extract": "Tennōji Ward is one of 24 wards of Osaka, Osaka Prefecture, Japan. It is named after the Shitennō-ji, the temple of the Four Heavenly Kings, which is located in the ward.",
-          "url": "https://en.wikipedia.org/wiki/Tenn%C5%8Dji-ku",
-          "official_url": "https://www.city.osaka.lg.jp/tennoji/",
-          "lat": 34.65777778,
-          "lng": 135.51944444
-        },
-        {
-          "title": "Hakata Station",
-          "extract": "Hakata Station  is a major railway station in Hakata-ku, Fukuoka, Japan. It is the largest and busiest railway terminal in Kyushu, and is a gateway to other cities in Kyushu for travelers coming from Honshu by rail travel. The San'yō Shinkansen from Osaka ends at this station.",
-          "url": "https://en.wikipedia.org/wiki/Hakata_Station",
-          "official_url": "",
-          "lat": 33.589803,
-          "lng": 130.420681
         }
       ],
       "London": [],
@@ -1273,16 +1226,7 @@
           "lng": 126.98333333
         }
       ],
-      "Tokyo": [
-        {
-          "title": "Roppongi",
-          "extract": "Roppongi is a district of Minato, Tokyo, Japan, famous for the Roppongi Hills development area, an upscale commercial and residential complex, and night club scene. Several foreign embassies are located in or near Roppongi. The district is in central Tokyo, situated south of Akasaka and north of Azabu and is noted for its nightlife, attracting both local residents and visitors from abroad.",
-          "url": "https://en.wikipedia.org/wiki/Roppongi",
-          "official_url": "",
-          "lat": 35.66,
-          "lng": 139.73
-        }
-      ],
+      "Tokyo": [],
       "Osaka": [],
       "London": [
         {
@@ -1547,6 +1491,14 @@
           "official_url": "https://www.thsrc.com.tw/"
         },
         {
+          "title": "Taipei Grand Mosque",
+          "extract": "The Taipei Grand Mosque, abbreviated as TGM, and also known as the Taipei Zheng He Mosque is a mosque located in the Da'an District of Taipei City, in Taiwan. It is the largest and oldest mosque in Taiwan and its most important Islamic structure.",
+          "url": "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque",
+          "official_url": "http://www.taipeimosque.org.tw/",
+          "lat": 25.02805556,
+          "lng": 121.53416667
+        },
+        {
           "title": "Beitou District",
           "extract": "Beitou District is the northernmost of the twelve districts of Taipei City, Taiwan. The historical spelling of the district is Peitou. The name originates from the Ketagalan word Kipatauw, meaning witch. Beitou is the most mountainous and highest of Taipei's districts, encompassing a meadow with rivers running through the valley which have abundant steam rising from them; the result of geothermal warming. The valley is often surrounded by mist shrouding the trees and grass. Beitou is famous for its hot springs. In March 2012, it was named one of the Top 10 Small Tourist Towns by the Tourism Bureau of Taiwan.",
           "url": "https://en.wikipedia.org/wiki/Beitou_District",
@@ -1581,18 +1533,18 @@
       ],
       "Rome": [
         {
-          "title": "Via Francigena",
-          "extract": "The Via Francigena, also known as Francisca or Romea, is an ancient itinerary and pilgrimage route running from the cathedral city of Canterbury in England, through France and Switzerland, to Rome and then to Apulia, Italy, where there were ports of embarkation for the Holy Land. It was known in Italy as the Via Francigena or the Via Romea Francigena. In medieval times it was an important road and pilgrimage route for those wishing to visit the Holy See and the tombs of the apostles Peter and Paul. The route was documented by Archbishop Sigeric on his return journey from Rome to Canterbury in around 990. Today, pilgrims still travel the route on foot, on horseback or by bicycle.",
-          "url": "https://en.wikipedia.org/wiki/Via_Francigena",
-          "official_url": "https://www.viefrancigene.org"
-        },
-        {
           "title": "Archbasilica of Saint John Lateran",
           "extract": "The Archbasilica of Saint John Lateran, commonly known as the Lateran Basilica or Saint John Lateran, is the Catholic cathedral of the Diocese of Rome in the city of Rome, Italy. It serves as the seat of the bishop of Rome and head of the worldwide Catholic Church: the pope. The only \"archbasilica\" in the world, it lies outside of Vatican City proper, which is located approximately four kilometres northwest. Nevertheless, as properties of the Holy See, the archbasilica and its adjoining edifices enjoy an extraterritorial status from Italy, pursuant to the terms of the Lateran Treaty of 1929. Dedicated to Christ the Saviour, in honor of John the Baptist and John the Evangelist, the place name",
           "url": "https://en.wikipedia.org/wiki/Archbasilica_of_Saint_John_Lateran",
           "official_url": "https://www.basilicasangiovanni.va/",
           "lat": 41.88590556,
           "lng": 12.50615556
+        },
+        {
+          "title": "Via Francigena",
+          "extract": "The Via Francigena, also known as Francisca or Romea, is an ancient itinerary and pilgrimage route running from the cathedral city of Canterbury in England, through France and Switzerland, to Rome and then to Apulia, Italy, where there were ports of embarkation for the Holy Land. It was known in Italy as the Via Francigena or the Via Romea Francigena. In medieval times it was an important road and pilgrimage route for those wishing to visit the Holy See and the tombs of the apostles Peter and Paul. The route was documented by Archbishop Sigeric on his return journey from Rome to Canterbury in around 990. Today, pilgrims still travel the route on foot, on horseback or by bicycle.",
+          "url": "https://en.wikipedia.org/wiki/Via_Francigena",
+          "official_url": "https://www.viefrancigene.org"
         },
         {
           "title": "Pantheon, Rome",
