@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 04:47",
+  "last_updated": "2027-01-02 04:11",
   "source": {
     "crawl": "Wikivoyage city extracts plus Wikipedia search and summary APIs",
     "enrichment": "Groq chat completions when GROQ_API_KEY is available",
@@ -547,7 +547,23 @@
         "Singapore": [],
         "Taipei": [],
         "Barcelona": [],
-        "Rome": [],
+        "Rome": [
+          {
+            "title": "Jerry Thomas Speakeasy",
+            "angle": "클럽, 스픽이지 바, 특이한 콘셉트 바처럼 밤의 에너지가 강한 장소",
+            "why": "The Jerry Thomas Speakeasy, also called the Jerry Thomas Project, is a drinking establishment in Campo de' Fiori, Rome. The bar was opened in 2010, by Leonardo Leuci. It is named a",
+            "source_titles": [
+              "Jerry Thomas Speakeasy"
+            ],
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Jerry_Thomas_Speakeasy"
+            ],
+            "official_url": "",
+            "reservation_hint": "출처 링크에서 운영 정보를 먼저 확인하세요.",
+            "lat": 41.897935,
+            "lng": 12.467918
+          }
+        ],
         "Berlin": [
           {
             "title": "Berghain",
@@ -889,6 +905,21 @@
             ],
             "official_url": "https://www.thsrc.com.tw/",
             "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요."
+          },
+          {
+            "title": "Taipei Grand Mosque",
+            "angle": "할랄 투어, 종교 유적지, 사원, 성당, 모스크처럼 믿음과 문화가 만나는 장소",
+            "why": "The Taipei Grand Mosque, abbreviated as TGM, and also known as the Taipei Zheng He Mosque is a mosque located in the Da'an District of Taipei City, in Taiwan. It is the largest and",
+            "source_titles": [
+              "Taipei Grand Mosque"
+            ],
+            "source_urls": [
+              "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque"
+            ],
+            "official_url": "http://www.taipeimosque.org.tw/",
+            "reservation_hint": "공식 사이트에서 운영시간과 예약 가능 여부를 확인하세요.",
+            "lat": 25.02805556,
+            "lng": 121.53416667
           },
           {
             "title": "Beitou District",
@@ -1316,7 +1347,16 @@
       "Singapore": [],
       "Taipei": [],
       "Barcelona": [],
-      "Rome": [],
+      "Rome": [
+        {
+          "title": "Jerry Thomas Speakeasy",
+          "extract": "The Jerry Thomas Speakeasy, also called the Jerry Thomas Project, is a drinking establishment in Campo de' Fiori, Rome. The bar was opened in 2010, by Leonardo Leuci. It is named after the Nineteenth century American bartender Jerry Thomas, and themed after a speakeasy from the Prohibition era. The speakeasy is known for enforcing a list of rules, such as banning vodka from the premises, requiring patrons to have a paid membership, and having a password for entry that changes daily. It has been included on the list of The World's 50 Best Bars.",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Thomas_Speakeasy",
+          "official_url": "",
+          "lat": 41.897935,
+          "lng": 12.467918
+        }
+      ],
       "Berlin": [
         {
           "title": "Berghain",
@@ -1520,6 +1560,14 @@
           "extract": "Taiwan High Speed Rail is a high-speed railway network in Taiwan, which consists of a single line that runs approximately 350 km (217 mi) along the western coast of the island, from Taipei in the north to the southern city of Kaohsiung. Its construction was managed by a private company, Taiwan High Speed Rail Corporation (THSRC), which also operates the line. The total cost of the project was NT$513.3 billion in 1998. The system's technology is based primarily on Japan's Shinkansen.",
           "url": "https://en.wikipedia.org/wiki/Taiwan_High_Speed_Rail",
           "official_url": "https://www.thsrc.com.tw/"
+        },
+        {
+          "title": "Taipei Grand Mosque",
+          "extract": "The Taipei Grand Mosque, abbreviated as TGM, and also known as the Taipei Zheng He Mosque is a mosque located in the Da'an District of Taipei City, in Taiwan. It is the largest and oldest mosque in Taiwan and its most important Islamic structure.",
+          "url": "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque",
+          "official_url": "http://www.taipeimosque.org.tw/",
+          "lat": 25.02805556,
+          "lng": 121.53416667
         },
         {
           "title": "Beitou District",
